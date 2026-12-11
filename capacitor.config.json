@@ -1,6 +1,5 @@
 {
   "appId": "com.qiyam.nuh",
   "appName": "رحلة القيم",
-  "webDir": "Deni",
-  "bundledWebRuntime": false
+  "webDir": "Deni"
 }
